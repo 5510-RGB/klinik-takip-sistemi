@@ -1,0 +1,511 @@
+{
+  "Hastalar": [
+    {
+      "Id": 1,
+      "Ad": "Ayşe",
+      "Soyad": "ÇELİK",
+      "TcKimlikNo": "11122233344",
+      "Telefon": "05401234567",
+      "DogumTarihi": "1990-05-20T00:00:00",
+      "KanGrubu": 0,
+      "SigortaTuru": 1,
+      "Alerjiler": ""
+    },
+    {
+      "Id": 2,
+      "Ad": "Mustafa",
+      "Soyad": "ARSLAN",
+      "TcKimlikNo": "22233344455",
+      "Telefon": "05412345678",
+      "DogumTarihi": "1965-02-08T00:00:00",
+      "KanGrubu": 7,
+      "SigortaTuru": 2,
+      "Alerjiler": "Penisilin"
+    },
+    {
+      "Id": 3,
+      "Ad": "Fatma",
+      "Soyad": "KOÇ",
+      "TcKimlikNo": "33344455566",
+      "Telefon": "05423456789",
+      "DogumTarihi": "2015-08-14T00:00:00",
+      "KanGrubu": 2,
+      "SigortaTuru": 1,
+      "Alerjiler": ""
+    },
+    {
+      "Id": 4,
+      "Ad": "Emre",
+      "Soyad": "AYDIN",
+      "TcKimlikNo": "44455566677",
+      "Telefon": "05434567890",
+      "DogumTarihi": "1998-12-01T00:00:00",
+      "KanGrubu": 4,
+      "SigortaTuru": 0,
+      "Alerjiler": ""
+    },
+    {
+      "Id": 5,
+      "Ad": "Selin",
+      "Soyad": "YILDIZ",
+      "TcKimlikNo": "55566677788",
+      "Telefon": "05445678901",
+      "DogumTarihi": "1975-04-17T00:00:00",
+      "KanGrubu": 1,
+      "SigortaTuru": 2,
+      "Alerjiler": "Polen, Toz"
+    },
+    {
+      "Id": 6,
+      "Ad": "Burak",
+      "Soyad": "POLAT",
+      "TcKimlikNo": "66677788899",
+      "Telefon": "05456789012",
+      "DogumTarihi": "1955-10-03T00:00:00",
+      "KanGrubu": 6,
+      "SigortaTuru": 1,
+      "Alerjiler": ""
+    },
+    {
+      "Id": 7,
+      "Ad": "Deniz",
+      "Soyad": "KURT",
+      "TcKimlikNo": "77788899900",
+      "Telefon": "05467890123",
+      "DogumTarihi": "2010-06-25T00:00:00",
+      "KanGrubu": 3,
+      "SigortaTuru": 1,
+      "Alerjiler": ""
+    },
+    {
+      "Id": 8,
+      "Ad": "Gizem",
+      "Soyad": "ÖZKAN",
+      "TcKimlikNo": "88899900011",
+      "Telefon": "05478901234",
+      "DogumTarihi": "1993-03-09T00:00:00",
+      "KanGrubu": 5,
+      "SigortaTuru": 0,
+      "Alerjiler": "Aspirin"
+    }
+  ],
+  "Doktorlar": [
+    {
+      "Id": 1,
+      "Ad": "Ahmet",
+      "Soyad": "YILMAZ",
+      "TcKimlikNo": "12345678901",
+      "Telefon": "05321112233",
+      "DogumTarihi": "1970-03-12T00:00:00",
+      "Unvan": "Prof. Dr.",
+      "Brans": 1,
+      "MuayeneUcreti": 1500
+    },
+    {
+      "Id": 2,
+      "Ad": "Elif",
+      "Soyad": "KAYA",
+      "TcKimlikNo": "23456789012",
+      "Telefon": "05332223344",
+      "DogumTarihi": "1985-07-04T00:00:00",
+      "Unvan": "Uzm. Dr.",
+      "Brans": 2,
+      "MuayeneUcreti": 800
+    },
+    {
+      "Id": 3,
+      "Ad": "Mehmet",
+      "Soyad": "DEMİR",
+      "TcKimlikNo": "34567890123",
+      "Telefon": "05343334455",
+      "DogumTarihi": "1978-11-23T00:00:00",
+      "Unvan": "Doç. Dr.",
+      "Brans": 3,
+      "MuayeneUcreti": 1200
+    },
+    {
+      "Id": 4,
+      "Ad": "Zeynep",
+      "Soyad": "ŞAHİN",
+      "TcKimlikNo": "45678901234",
+      "Telefon": "05354445566",
+      "DogumTarihi": "1988-01-30T00:00:00",
+      "Unvan": "Uzm. Dr.",
+      "Brans": 0,
+      "MuayeneUcreti": 700
+    },
+    {
+      "Id": 5,
+      "Ad": "Can",
+      "Soyad": "ÖZTÜRK",
+      "TcKimlikNo": "56789012345",
+      "Telefon": "05365556677",
+      "DogumTarihi": "1982-09-15T00:00:00",
+      "Unvan": "Uzm. Dr.",
+      "Brans": 6,
+      "MuayeneUcreti": 900
+    }
+  ],
+  "Randevular": [
+    {
+      "Id": 1,
+      "Tip": 2,
+      "HastaId": 1,
+      "DoktorId": 1,
+      "Tarih": "2026-09-02T09:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 1,
+      "Notlar": "Acil başvuru"
+    },
+    {
+      "Id": 2,
+      "Tip": 0,
+      "HastaId": 4,
+      "DoktorId": 2,
+      "Tarih": "2026-09-06T10:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 3,
+      "Tip": 0,
+      "HastaId": 7,
+      "DoktorId": 3,
+      "Tarih": "2026-09-10T11:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 4,
+      "Tip": 1,
+      "HastaId": 2,
+      "DoktorId": 4,
+      "Tarih": "2026-09-14T12:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 5,
+      "Tip": 0,
+      "HastaId": 5,
+      "DoktorId": 5,
+      "Tarih": "2026-09-18T13:00:00+03:00",
+      "Durum": 2,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 6,
+      "Tip": 0,
+      "HastaId": 8,
+      "DoktorId": 1,
+      "Tarih": "2026-09-22T14:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 7,
+      "Tip": 1,
+      "HastaId": 3,
+      "DoktorId": 2,
+      "Tarih": "2026-09-26T15:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 8,
+      "Tip": 2,
+      "HastaId": 6,
+      "DoktorId": 3,
+      "Tarih": "2026-09-30T16:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Acil başvuru"
+    },
+    {
+      "Id": 9,
+      "Tip": 0,
+      "HastaId": 1,
+      "DoktorId": 4,
+      "Tarih": "2026-10-04T09:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 10,
+      "Tip": 1,
+      "HastaId": 4,
+      "DoktorId": 5,
+      "Tarih": "2026-10-08T10:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 11,
+      "Tip": 0,
+      "HastaId": 7,
+      "DoktorId": 1,
+      "Tarih": "2026-10-12T11:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 12,
+      "Tip": 0,
+      "HastaId": 2,
+      "DoktorId": 2,
+      "Tarih": "2026-10-16T12:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 13,
+      "Tip": 1,
+      "HastaId": 5,
+      "DoktorId": 3,
+      "Tarih": "2026-10-20T13:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 14,
+      "Tip": 0,
+      "HastaId": 8,
+      "DoktorId": 4,
+      "Tarih": "2026-10-24T14:00:00+03:00",
+      "Durum": 2,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 15,
+      "Tip": 2,
+      "HastaId": 3,
+      "DoktorId": 5,
+      "Tarih": "2026-10-28T15:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 5,
+      "Notlar": "Acil başvuru"
+    },
+    {
+      "Id": 16,
+      "Tip": 1,
+      "HastaId": 6,
+      "DoktorId": 1,
+      "Tarih": "2026-11-01T16:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 17,
+      "Tip": 0,
+      "HastaId": 1,
+      "DoktorId": 2,
+      "Tarih": "2026-11-05T09:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 18,
+      "Tip": 0,
+      "HastaId": 4,
+      "DoktorId": 3,
+      "Tarih": "2026-11-09T10:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 19,
+      "Tip": 1,
+      "HastaId": 7,
+      "DoktorId": 4,
+      "Tarih": "2026-11-13T11:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 20,
+      "Tip": 0,
+      "HastaId": 2,
+      "DoktorId": 5,
+      "Tarih": "2026-11-17T12:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 21,
+      "Tip": 0,
+      "HastaId": 5,
+      "DoktorId": 1,
+      "Tarih": "2026-11-21T13:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 22,
+      "Tip": 2,
+      "HastaId": 8,
+      "DoktorId": 2,
+      "Tarih": "2026-11-25T14:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 2,
+      "Notlar": "Acil başvuru"
+    },
+    {
+      "Id": 23,
+      "Tip": 0,
+      "HastaId": 3,
+      "DoktorId": 3,
+      "Tarih": "2026-11-29T15:00:00+03:00",
+      "Durum": 2,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 24,
+      "Tip": 0,
+      "HastaId": 6,
+      "DoktorId": 4,
+      "Tarih": "2026-12-03T16:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 25,
+      "Tip": 1,
+      "HastaId": 1,
+      "DoktorId": 5,
+      "Tarih": "2026-12-07T09:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 26,
+      "Tip": 0,
+      "HastaId": 4,
+      "DoktorId": 1,
+      "Tarih": "2026-12-11T10:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 27,
+      "Tip": 0,
+      "HastaId": 7,
+      "DoktorId": 2,
+      "Tarih": "2026-12-15T11:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 28,
+      "Tip": 1,
+      "HastaId": 2,
+      "DoktorId": 3,
+      "Tarih": "2026-12-19T12:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 29,
+      "Tip": 2,
+      "HastaId": 5,
+      "DoktorId": 4,
+      "Tarih": "2026-12-23T13:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 4,
+      "Notlar": "Acil başvuru"
+    },
+    {
+      "Id": 30,
+      "Tip": 0,
+      "HastaId": 8,
+      "DoktorId": 5,
+      "Tarih": "2026-12-27T14:00:00+03:00",
+      "Durum": 1,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 31,
+      "Tip": 1,
+      "HastaId": 3,
+      "DoktorId": 1,
+      "Tarih": "2026-12-31T15:00:00+03:00",
+      "Durum": 0,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 32,
+      "Tip": 0,
+      "HastaId": 6,
+      "DoktorId": 2,
+      "Tarih": "2027-01-04T16:00:00+03:00",
+      "Durum": 0,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 33,
+      "Tip": 0,
+      "HastaId": 1,
+      "DoktorId": 3,
+      "Tarih": "2027-01-08T09:00:00+03:00",
+      "Durum": 0,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 34,
+      "Tip": 1,
+      "HastaId": 4,
+      "DoktorId": 4,
+      "Tarih": "2027-01-12T10:00:00+03:00",
+      "Durum": 0,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Tahlil sonuç kontrolü"
+    },
+    {
+      "Id": 35,
+      "Tip": 0,
+      "HastaId": 7,
+      "DoktorId": 5,
+      "Tarih": "2027-01-16T11:00:00+03:00",
+      "Durum": 0,
+      "AciliyetSeviyesi": 3,
+      "Notlar": "Genel muayene"
+    },
+    {
+      "Id": 36,
+      "Tip": 2,
+      "HastaId": 2,
+      "DoktorId": 1,
+      "Tarih": "2027-01-20T12:00:00+03:00",
+      "Durum": 0,
+      "AciliyetSeviyesi": 1,
+      "Notlar": "Acil başvuru"
+    }
+  ]
+}

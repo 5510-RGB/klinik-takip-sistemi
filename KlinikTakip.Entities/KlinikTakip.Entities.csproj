@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>KlinikTakip.Entities</RootNamespace>
+  </PropertyGroup>
+
+  <!-- [KAPSÜLLEME] "internal" üyeler (ör. Id'nin set'i) sadece alt katmanlara açılır, UI değiştiremez. -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="KlinikTakip.DataAccess" />
+    <InternalsVisibleTo Include="KlinikTakip.Business" />
+  </ItemGroup>
+
+</Project>

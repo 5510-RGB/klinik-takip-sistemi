@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>KlinikTakip.Business</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KlinikTakip.Entities\KlinikTakip.Entities.csproj" />
+    <ProjectReference Include="..\KlinikTakip.DataAccess\KlinikTakip.DataAccess.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,40 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KlinikTakip.Entities", "KlinikTakip.Entities\KlinikTakip.Entities.csproj", "{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C51}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KlinikTakip.DataAccess", "KlinikTakip.DataAccess\KlinikTakip.DataAccess.csproj", "{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C52}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KlinikTakip.Business", "KlinikTakip.Business\KlinikTakip.Business.csproj", "{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C53}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KlinikTakip.UI", "KlinikTakip.UI\KlinikTakip.UI.csproj", "{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C54}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F1A6C21-8B2E-4C5D-9A11-0E1F2A3B4C54}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>KlinikTakip.UI</RootNamespace>
+    <AssemblyName>KlinikTakip</AssemblyName>
+  </PropertyGroup>
+
+  <!-- Bilgisayarınızda kurulu DevExpress v26.2.3 yerel paketleri (nuget.config ile otomatik bulunur) -->
+  <ItemGroup>
+    <PackageReference Include="DevExpress.Win.Grid" Version="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Navigation" Version="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Dashboard" Version="26.2.3" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" Version="26.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\KlinikTakip.Entities\KlinikTakip.Entities.csproj" />
+    <ProjectReference Include="..\KlinikTakip.DataAccess\KlinikTakip.DataAccess.csproj" />
+    <ProjectReference Include="..\KlinikTakip.Business\KlinikTakip.Business.csproj" />
+  </ItemGroup>
+
+</Project>
